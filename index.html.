@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pham Ly Lan Vy | Model & Actress</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#222;background:#faf9f6}
+a{color:inherit;text-decoration:none}
+header{padding:22px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;position:sticky;top:0;background:#faf9f6;z-index:10}
+.logo{font-family:Georgia,serif;font-size:21px;letter-spacing:2px}
+nav{display:flex;gap:22px;align-items:center;font-size:11px;letter-spacing:1px}
+select{border:0;background:transparent;font-size:12px}
+.hero{padding:85px 8% 65px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:4px;color:#888;margin-bottom:25px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(48px,8vw,100px);line-height:1.02}
+.hero p{margin-top:25px;color:#777;line-height:1.8;font-size:14px;max-width:420px}
+.photo{min-height:440px;background:linear-gradient(145deg,#ded8cd,#b9afa0,#e9e4dc);display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;letter-spacing:3px}
+.hero .photo{min-height:550px}
+.btn{display:inline-block;margin-top:28px;border:1px solid #333;padding:14px 25px;font-size:10px;letter-spacing:2px}
+section{padding:75px 8%;border-top:1px solid #e5e2dc}
+.section-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px}
+h2{font-family:Georgia,serif;font-size:42px;font-weight:400}
+.small{font-size:10px;letter-spacing:2px;color:#999}
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:50px;line-height:1.9;color:#666;font-size:14px}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.detail{border-bottom:1px solid #ddd;padding:12px 0}
+.detail b{display:block;color:#222;font-size:10px;letter-spacing:2px;margin-bottom:5px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery .photo{min-height:330px}
+.gallery .photo:nth-child(2){margin-top:45px}
+.gallery .photo:nth-child(5){margin-top:45px}
+.categories{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.category{padding:30px;border:1px solid #ddd;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}
+.category span{font-family:Georgia,serif;font-size:25px}
+.category small{letter-spacing:2px;color:#999}
+.tvc{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.video{background:#e5e1d9;min-height:210px;display:flex;align-items:center;justify-content:center;color:#777;letter-spacing:2px;font-size:11px}
+.video-card p{font-family:Georgia,serif;font-size:21px;margin-top:12px}
+.contact{background:#252522;color:#f8f6f1;padding:75px 8%}
+.contact h2{font-size:55px}
+.contact p{color:#bbb;margin-top:20px;line-height:2}
+.contact a{border-bottom:1px solid #aaa}
+footer{padding:25px 8%;font-size:10px;letter-spacing:2px;color:#888;display:flex;justify-content:space-between}
+@media(max-width:650px){
+ header{padding:18px 5%;flex-wrap:wrap;gap:15px}
+ nav{width:100%;overflow-x:auto;gap:17px}
+ .hero{grid-template-columns:1fr;padding:55px 6% 40px;gap:30px}
+ .hero .photo{min-height:390px}
+ section{padding:55px 6%}
+ .profile{grid-template-columns:1fr;gap:25px}
+ .gallery{grid-template-columns:1fr 1fr;gap:10px}
+ .gallery .photo{min-height:230px}
+ .gallery .photo:nth-child(2),.gallery .photo:nth-child(5){margin-top:0}
+ .categories,.tvc{grid-template-columns:1fr}
+ h2{font-size:34px}
+ .section-top{gap:15px}
+ .contact h2{font-size:42px}
+ footer{gap:15px;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">LAN VY.</div>
+ <nav>
+  <a href="#about" data-en="ABOUT" data-vi="GIỚI THIỆU">ABOUT</a>
+  <a href="#portfolio" data-en="PORTFOLIO" data-vi="HÌNH ẢNH">PORTFOLIO</a>
+  <a href="#tvc" data-en="TVC & FILM" data-vi="TVC & VIDEO">TVC & FILM</a>
+  <a href="#contact" data-en="CONTACT" data-vi="LIÊN HỆ">CONTACT</a>
+  <select id="language" aria-label="Language">
+   <option value="en">EN</option>
+   <option value="vi">VI</option>
+   <option value="zh">中文</option>
+   <option value="th">TH</option>
+  </select>
+ </nav>
+</header>
+
+<main>
+<div class="hero">
+ <div>
+  <div class="eyebrow">MODEL · ACTRESS · PRESENTER</div>
+  <h1>Pham Ly<br>Lan Vy</h1>
+  <p data-en="A Vietnamese model and actress working across fashion, beauty, lifestyle and commercial campaigns." data-vi="Người mẫu và diễn viên Việt Nam hoạt động trong lĩnh vực thời trang, làm đẹp, lifestyle và quảng cáo.">A Vietnamese model and actress working across fashion, beauty, lifestyle and commercial campaigns.</p>
+  <a class="btn" href="#portfolio" data-en="EXPLORE PORTFOLIO →" data-vi="KHÁM PHÁ PORTFOLIO →">EXPLORE PORTFOLIO →</a>
+ </div>
+ <div class="photo">YOUR MAIN PORTRAIT</div>
+</div>
+
+<section id="about">
+ <div class="section-top">
+  <h2 data-en="Model Profile" data-vi="Hồ sơ người mẫu">Model Profile</h2>
+  <span class="small">01 / PROFILE</span>
+ </div>
+ <div class="profile">
+  <div>
+   <p data-en="Based in Vietnam, available for fashion, beauty, lifestyle, advertising, film and international projects. Open to creative collaborations and brand campaigns." data-vi="Hoạt động tại Việt Nam, sẵn sàng tham gia các dự án thời trang, làm đẹp, quảng cáo, phim ảnh và hợp tác quốc tế.">Based in Vietnam, available for fashion, beauty, lifestyle, advertising, film and international projects. Open to creative collaborations and brand campaigns.</p>
+  </div>
+  <div class="details">
+   <div class="detail"><b>HEIGHT</b> Add your height</div>
+   <div class="detail"><b>MEASUREMENTS</b> Add your measurements</div>
+   <div class="detail"><b>HAIR / EYES</b> Add details</div>
+   <div class="detail"><b>BASED IN</b> Hanoi, Vietnam</div>
+   <div class="detail"><b>LANGUAGES</b> Vietnamese · English · Chinese · Thai</div>
+   <div class="detail"><b>WORK</b> Model · Actress · MC</div>
+  </div>
+ </div>
+</section>
+
+<section id="portfolio">
+ <div class="section-top">
+  <h2 data-en="Selected Portfolio" data-vi="Tác phẩm tiêu biểu">Selected Portfolio</h2>
+  <span class="small">02 / WORKS</span>
+ </div>
+ <div class="categories">
+  <a class="category" href="#gallery"><span>Beauty Campaigns</span><small>01 — BEAUTY</small></a>
+  <a class="category" href="#gallery"><span>Lifestyle Advertising</span><small>02 — LIFESTYLE</small></a>
+  <a class="category" href="#gallery"><span>Brand Commercial</span><small>03 — COMMERCIAL</small></a>
+  <a class="category" href="#gallery"><span>Product Campaigns</span><small>04 — PRODUCT</small></a>
+  <a class="category" href="#gallery"><span>Brand Collaborations</span><small>05 — COLLABORATION</small></a>
+  <a class="category" href="#gallery"><span>Editorial & Fashion</span><small>06 — EDITORIAL</small></a>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="section-top">
+  <h2>Photo Gallery</h2>
+  <span class="small">03 / SELECTED IMAGES</span>
+ </div>
+ <div class="gallery">
+  <div class="photo">PHOTO 01</div>
+  <div class="photo">PHOTO 02</div>
+  <div class="photo">PHOTO 03</div>
+  <div class="photo">PHOTO 04</div>
+  <div class="photo">PHOTO 05</div>
+  <div class="photo">PHOTO 06</div>
+ </div>
+</section>
+
+<section id="tvc">
+ <div class="section-top">
+  <h2>TVC & Video</h2>
+  <span class="small">04 / ON SCREEN</span>
+ </div>
+ <div class="tvc">
+  <div class="video-card"><div class="video">ADD TVC VIDEO LINK</div><p>Commercial Film — 01</p></div>
+  <div class="video-card"><div class="video">ADD TVC VIDEO LINK</div><p>Brand Campaign — 02</p></div>
+  <div class="video-card"><div class="video">ADD TVC VIDEO LINK</div><p>Lifestyle Film — 03</p></div>
+  <div class="video-card"><div class="video">ADD TVC VIDEO LINK</div><p>Beauty Campaign — 04</p></div>
+ </div>
+</section>
+
+<div class="contact" id="contact">
+ <div class="eyebrow">LET'S WORK TOGETHER</div>
+ <h2>Booking &<br>Contact.</h2>
+ <p>For bookings, collaborations and project inquiries:</p>
+ <p>Email: <a href="mailto:YOUR-EMAIL@example.com">YOUR EMAIL</a><br>
+ Instagram: <a href="https://instagram.com/">YOUR INSTAGRAM</a><br>
+ Location: Hanoi, Vietnam</p>
+</div>
+</main>
+<footer>
+ <span>© 2026 PHAM LY LAN VY</span>
+ <span>MODEL · ACTRESS · PRESENTER</span>
+</footer>
+
+<script>
+const translations={
+en:{},
+vi:{},
+zh:{
+ABOUT:"关于我",PORTFOLIO:"作品集","TVC & FILM":"广告与影视",CONTACT:"联系方式"
+},
+th:{
+ABOUT:"เกี่ยวกับฉัน",PORTFOLIO:"ผลงาน","TVC & FILM":"โฆษณาและวิดีโอ",CONTACT:"ติดต่อ"
+}
+};
+document.getElementById("language").addEventListener("change",function(){
+const lang=this.value;
+document.querySelectorAll("nav a").forEach(a=>{
+const key=a.textContent.trim();
+const map=translations[lang]||{};
+if(lang==="en"||lang==="vi"){
+a.textContent=a.dataset[lang]||key;
+}else{
+a.textContent=map[key]||key;
+}
+});
+});
+</script>
+</body>
+</html>
